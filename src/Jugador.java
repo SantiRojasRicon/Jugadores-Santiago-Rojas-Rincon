@@ -1,14 +1,17 @@
-
 import java.util.Date;
 public class Jugador {
-    int id;
-    String name;
-    int dorsal;
-    Date nacimiento;
-    float altura;
-    float peso;
-    String equipo;
 
+    String name;
+    String equipo;
+    int id;
+    int dorsal;
+    float peso;
+    float altura;
+    Date nacimiento;
+    public boolean pasar(Jugador receptor, float fuerza) {
+        System.out.println(name + " pasa el balón a " + receptor.name + " con fuerza " + fuerza);
+        return true;
+    }
     public void correr() {
         System.out.println(name + " está corriendo");
     }
@@ -16,9 +19,4 @@ public class Jugador {
         System.out.println(name + " patea con potencia " + potencia + " hacia " + direccion);
         return true;
     }
-    public boolean pasar(Jugador receptor, float fuerza) {
-        System.out.println(name + " pasa el balón a " + receptor.name + " con fuerza " + fuerza);
-        return true;
-    }
-
 }
